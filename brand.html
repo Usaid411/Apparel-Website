@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style Identity Cards | ThreadSphere</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="brand.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">THREAD<span>SPHERE</span></div>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="brand.html" class="active">Brands</a>
+                <a href="collection.html">Collections</a>
+                <a href="stylefinder.html">Style Finder</a>
+                <a href="#" class="mobile-only-btn">Discover Style</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon active" aria-label="View Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count">2</span>
+                </a>
+                
+                <button class="discover-btn">Discover Style</button>
+                
+                <button class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container main-content">
+        <header class="page-header">
+            <span class="eyebrow">Brand Showcase</span>
+            <h1>Style <span class="accent-text">Identity Cards</span></h1>
+            <p class="header-desc">Each brand we curate has a distinct philosophy, aesthetic, and story. Discover what makes them unique and find the ones that speak to you.</p>
+        </header>
+
+        <div class="card-list">
+
+            <article class="card reveal-on-scroll">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1544642899-f0d6e5f6ed6f?q=80&w=800&auto=format&fit=crop" alt="Urban Collective Hoodie">
+                    <span class="category-tag">Streetwear</span>
+                </div>
+                <div class="card-content">
+                    <span class="location">Brooklyn, NY</span>
+                    <h2>Urban Collective</h2>
+                    <p class="quote">"Where street meets statement"</p>
+                    <p class="description">Born from the gritty streets of Brooklyn, Urban Collective channels raw urban energy into wearable art. Each piece tells a story of rebellion, creativity, and authentic self-expression.</p>
+
+                    <div class="aesthetics">
+                        <span class="label">Signature Aesthetics</span>
+                        <div class="tags">
+                            <span>Bold Graphics</span>
+                            <span>Oversized Silhouettes</span>
+                            <span>Cultural References</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-box">
+                        <span class="feature-title">Why it stands out</span>
+                        <p>Collaborations with underground artists and limited drops that sell out in minutes.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card reveal-on-scroll">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?q=80&w=800&auto=format&fit=crop" alt="Minimalist Clothing">
+                    <span class="category-tag">Minimalist</span>
+                </div>
+                <div class="card-content">
+                    <span class="location">Copenhagen, DK</span>
+                    <h2>Nordic Form</h2>
+                    <p class="quote">"Silence in every stitch"</p>
+                    <p class="description">Embracing the philosophy of 'Hygge', Nordic Form focuses on functional simplicity and neutral palettes. We believe that true luxury lies in the absence of unnecessary details.</p>
+
+                    <div class="aesthetics">
+                        <span class="label">Signature Aesthetics</span>
+                        <div class="tags">
+                            <span>Earth Tones</span>
+                            <span>Sustainable Linen</span>
+                            <span>Clean Lines</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-box">
+                        <span class="feature-title">Why it stands out</span>
+                        <p>Fabric sourced from carbon-neutral farms and a lifetime repair guarantee on all coats.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card reveal-on-scroll">
+                <div class="card-image">
+                    <img src="https://techwear-outfits.com/cdn/shop/files/techwear-jacket_56833397-00ed-4a8c-91a8-621f8f1b1b9e.jpg?v=1725208277&width=600" alt="Futuristic Techwear">
+                    <span class="category-tag">Techwear</span>
+                </div>
+                <div class="card-content">
+                    <span class="location">Tokyo, JP</span>
+                    <h2>Neon Pulse</h2>
+                    <p class="quote">"Functionality for the future"</p>
+                    <p class="description">Engineered for the neon-lit metropolis, Neon Pulse merges high-performance utility with cyberpunk aesthetics. Water-resistant, adaptable, and relentlessly forward-thinking.</p>
+
+                    <div class="aesthetics">
+                        <span class="label">Signature Aesthetics</span>
+                        <div class="tags">
+                            <span>Utility Pockets</span>
+                            <span>Reflective Strips</span>
+                            <span>Matte Black</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-box">
+                        <span class="feature-title">Why it stands out</span>
+                        <p>Integration of modular attachments allowing jackets to transform into bags or vests.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card reveal-on-scroll">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1582552938357-32b906df40cb?q=80&w=800&auto=format&fit=crop" alt="Vintage Denim">
+                    <span class="category-tag">Heritage</span>
+                </div>
+                <div class="card-content">
+                    <span class="location">Nashville, TN</span>
+                    <h2>Heritage Loom</h2>
+                    <p class="quote">"Crafted to outlast time"</p>
+                    <p class="description">A tribute to the American frontier. We use vintage shuttle looms to create heavy-weight denim and leather goods that develop a unique patina the more you wear them.</p>
+
+                    <div class="aesthetics">
+                        <span class="label">Signature Aesthetics</span>
+                        <div class="tags">
+                            <span>Raw Selvedge</span>
+                            <span>Brass Hardware</span>
+                            <span>Heavy Canvas</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-box">
+                        <span class="feature-title">Why it stands out</span>
+                        <p>Each pair of jeans is hand-numbered and comes with a history of the cotton crop used.</p>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <div class="logo footer-logo">THREAD<span>SPHERE</span></div>
+                <p>Curated apparel connecting style, story & identity. We believe clothing is more than fabric — it's expression and narrative.</p>
+                <div class="social-icons">
+                    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733614.png" alt="Instagram"></a>
+                    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="brand.html">Brands</a></li>
+                    <li><a href="collection.html">Collections</a></li>
+                    <li><a href="stylerfinder.html">Style Finder</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#">Streetwear</a></li>
+                    <li><a href="#">Minimalist</a></li>
+                    <li><a href="#">Techwear</a></li>
+                    <li><a href="#">Heritage</a></li>
+                    <li><a href="#">Contemporary</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025 ThreadSphere. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThreadSphere</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">THREAD<span>SPHERE</span></div>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="brand.html">Brands</a>
+                <a href="collection.html">Collections</a>
+                <a href="stylefinder.html">Style Finder</a>
+                <a href="#" class="mobile-only-btn">Discover Style</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon" aria-label="View Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count">2</span>
+                </a>
+                <button class="discover-btn">Discover Style</button>
+                <button class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content container">
+            <p class="label"><span>✧</span> CURATED FASHION EXPERIENCE</p>
+            <h1 class="hero-title">
+                Wear What <br>
+                <span>Speaks</span>
+            </h1>
+            <p class="hero-text">
+                Discover curated apparel that connects style, story & identity. Fashion isn't just fabric — it's expression and narrative.
+            </p>
+            <div class="hero-buttons">
+                <a href="collection.html" class="btn-primary">Explore Collections →</a>
+                <a href="stylerfinder.html" class="btn-outline">Find Your Style</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="brands-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="header-content">
+                    <span class="subtitle">Curated Selection</span>
+                    <h2>Featured <span>Brands</span></h2>
+                </div>
+                <a href="#" class="view-all-btn">View All Brands &rarr;</a>
+            </div>
+
+            <div class="brands-grid">
+                <div class="brand-card reveal-on-scroll">
+                    <div class="card-bg" style="background-image: url('https://blog.bc-collection.eu/wp-content/uploads/2023/02/visuarticle1.png');"></div>
+                    <div class="card-content">
+                        <span class="card-category">Streetwear</span>
+                        <h3 class="card-title">Urban Collective</h3>
+                    </div>
+                </div>
+
+                <div class="brand-card reveal-on-scroll">
+                    <div class="card-bg" style="background-image: url('https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?q=80&w=800&auto=format&fit=crop');"></div>
+                    <div class="card-content">
+                        <span class="card-category">Minimalist</span>
+                        <h3 class="card-title">Muji Essence</h3>
+                    </div>
+                </div>
+
+                <div class="brand-card reveal-on-scroll">
+                    <div class="card-bg" style="background-image: url('https://techwear-outfits.com/cdn/shop/files/techwear-jacket_56833397-00ed-4a8c-91a8-621f8f1b1b9e.jpg?v=1725208277&width=600');"></div>
+                    <div class="card-content">
+                        <span class="card-category">Techwear</span>
+                        <h3 class="card-title">Nexus Gear</h3>
+                    </div>
+                </div>
+
+                <div class="brand-card reveal-on-scroll">
+                    <div class="card-bg" style="background-image: url('https://i2-prod.irishmirror.ie/incoming/article21652237.ece/ALTERNATES/s615b/2_David-Beckham.jpg');"></div>
+                    <div class="card-content">
+                        <span class="card-category">Heritage</span>
+                        <h3 class="card-title">Classic Revival</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="collections-section">
+        <div class="container">
+            <div class="collections-header">
+                <span class="subtitle">Style Categories</span>
+                <h2>Explore <span>Collections</span></h2>
+                <p class="section-desc">Curated categories designed around styling inspiration, not just products.</p>
+            </div>
+
+            <div class="collections-grid">
+                <div class="collection-card reveal-on-scroll">
+                    <div class="collection-bg" style="background-image: url('https://images.unsplash.com/photo-1539533113208-f6df8cc8b543?q=80&w=1287&auto=format&fit=crop');"></div>
+                    <div class="collection-content">
+                        <span class="piece-count">48 Pieces</span>
+                        <h3 class="collection-title">Outerwear</h3>
+                        <p class="collection-desc">Layer with intention</p>
+                    </div>
+                </div>
+
+                <div class="collection-card reveal-on-scroll">
+                    <div class="collection-bg" style="background-image: url('https://images.unsplash.com/photo-1562157873-818bc0726f68?q=80&w=1227&auto=format&fit=crop');"></div>
+                    <div class="collection-content">
+                        <span class="piece-count">72 Pieces</span>
+                        <h3 class="collection-title">Essentials</h3>
+                        <p class="collection-desc">Foundation of style</p>
+                    </div>
+                </div>
+
+                <div class="collection-card reveal-on-scroll">
+                    <div class="collection-bg" style="background-image: url('https://img.freepik.com/free-photo/top-view-assortment-different-traveling-elements_23-2148884966.jpg');"></div>
+                    <div class="collection-content">
+                        <h3 class="collection-title">Accessories </h3>
+                        <p class="collection-desc">Details That Define</p>
+                    </div>
+                </div>
+
+                 <div class="collection-card reveal-on-scroll">
+                    <div class="collection-bg" style="background-image: url('https://cdn.mos.cms.futurecdn.net/VzUqgr8pfbNcfXrpzeVBPE-1920-80.jpg');"></div>
+                    <div class="collection-content">
+                        <h3 class="collection-title">Fragrance</h3>
+                        <p class="collection-desc">Leave a trail of enchantment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="style-finder-section">
+        <div class="container">
+            <div class="tagline">
+                <span class="star-icon">❖</span> DISCOVER YOUR IDENTITY
+            </div>
+            <h1 class="finder-title">
+                Find Your <span class="italic-highlight">Style Direction</span>
+            </h1>
+            <p class="subtitle">
+                Take our style quiz to discover whether you're a Minimalist Nomad,<br>
+                Urban Rebel, Retro Modernist, or something entirely unique.
+            </p>
+            <button class="cta-btn">
+                Start Style Quiz <span class="arrow">&rightarrow;</span>
+            </button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <div class="logo footer-logo">THREAD<span>SPHERE</span></div>
+                <p>
+                    Curated apparel connecting style, story & identity.
+                    We believe clothing is more than fabric — it's expression and narrative.
+                </p>
+                <div class="social-icons">
+                    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733614.png" alt="Instagram"></a>
+                    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Brands</a></li>
+                    <li><a href="#">Collections</a></li>
+                    <li><a href="#">Style Finder</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#">Streetwear</a></li>
+                    <li><a href="#">Minimalist</a></li>
+                    <li><a href="#">Techwear</a></li>
+                    <li><a href="#">Heritage</a></li>
+                    <li><a href="#">Contemporary</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 ThreadSphere. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

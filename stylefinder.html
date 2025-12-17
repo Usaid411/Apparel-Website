@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style Finder | ThreadSphere</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylefinder.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">THREAD<span>SPHERE</span></div>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="brand.html">Brands</a>
+                <a href="collection.html">Collections</a>
+                <a href="stylefinder.html" class="active">Style Finder</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon" aria-label="View Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count">2</span>
+                </a>
+                <button class="discover-btn">Discover Style</button>
+                <button class="menu-toggle" id="mobileMenuBtn">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="quiz-wrapper">
+        <div class="container quiz-container" id="quiz-ui">
+
+            <div class="quiz-header animate-load">
+                <div class="progress-info">
+                    <span id="question-tracker">Question 1 of 5</span>
+                    <span id="percentage-tracker">20% Complete</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" id="progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="quiz-content animate-load" style="animation-delay: 0.2s;">
+                <span class="eyebrow"> Style Quiz</span>
+                <h1 class="question-text" id="question-text">How would you describe your ideal weekend outfit?</h1>
+
+                <div class="options-grid" id="options-container">
+                    </div>
+            </div>
+        </div>
+
+        <div class="container result-container" id="result-ui" style="display: none;">
+            <div class="result-content animate-load">
+                <span class="eyebrow">Your Style Persona</span>
+                <h1 class="result-title">The Modern Minimalist</h1>
+                <p class="result-desc">You appreciate clean lines, neutral palettes, and high-quality basics. Your style is effortless, functional, and timeless.</p>
+                <button class="restart-btn" onclick="location.reload()">Retake Quiz</button>
+                <button class="discover-btn" style="margin-top: 20px; display: inline-block;">Shop The Collection</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <div class="logo footer-logo">THREAD<span>SPHERE</span></div>
+                <p>Curated apparel connecting style, story & identity. We believe clothing is more than fabric — it's expression and narrative.</p>
+                <div class="social-icons">
+                    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733614.png" alt="Instagram"></a>
+                    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="brand.html">Brands</a></li>
+                    <li><a href="collection.html">Collections</a></li>
+                    <li><a href="stylefinder.html">Style Finder</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#">Streetwear</a></li>
+                    <li><a href="#">Minimalist</a></li>
+                    <li><a href="#">Techwear</a></li>
+                    <li><a href="#">Heritage</a></li>
+                    <li><a href="#">Contemporary</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025 ThreadSphere. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
